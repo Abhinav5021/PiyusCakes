@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyu's Cakes | Handcrafted Gourmet & Custom Cakes in Talegaon Dabhade</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display (Serif) & Plus Jakarta Sans (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FFFDF9',
+              100: '#FDF8F2',
+              200: '#F7EDE2',
+              300: '#EFE0CE',
+            },
+            cocoa: {
+              700: '#5C3A2E',
+              800: '#432818',
+              900: '#2E1A12',
+            },
+            blush: {
+              100: '#FCECEB',
+              200: '#F6D3D0',
+              400: '#D97B76',
+              500: '#C45D58',
+              600: '#A84742',
+            },
+            gold: {
+              400: '#D4A359',
+              500: '#B8863B',
+              600: '#9A6D29',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -10px rgba(46, 26, 18, 0.08)',
+            'warm': '0 15px 35px -10px rgba(196, 93, 88, 0.16)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom subtle animations and scrollbar styling */
+    body {
+      background-color: #FDF8F2;
+      color: #2E1A12;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    .cake-card {
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    }
+
+    .cake-card:hover {
+      transform: translateY(-6px);
+    }
+
+    /* Custom subtle pattern overlay */
+    .bakery-pattern {
+      background-image: radial-gradient(#D4A359 0.75px, transparent 0.75px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blush-200 selection:text-cocoa-900 overflow-x-hidden">
+
+  <!-- Top Info Bar -->
+  <div class="bg-cocoa-900 text-cream-100 text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Open Daily: <strong class="font-semibold text-gold-400">8:00 AM – 10:00 PM</strong> • Vidya Vihar Colony, Talegaon Dabhade</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="hidden md:inline text-cream-200">100% Eggless Options Available</span>
+        <a href="tel:+919096992155" class="hover:text-gold-400 transition font-medium flex items-center gap-1">
+          <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          +91 90969 92155
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-cream-50/90 backdrop-blur-md border-b border-cream-300/80 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-blush-500 to-cocoa-800 flex items-center justify-center shadow-warm group-hover:scale-105 transition">
+            <!-- Custom Cake Icon SVG -->
+            <svg class="w-6 h-6 text-cream-50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/>
+              <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/>
+              <path d="M2 21h20"/>
+              <path d="M7 8v3"/>
+              <path d="M12 8v3"/>
+              <path d="M17 8v3"/>
+              <path d="M7 4h.01"/>
+              <path d="M12 4h.01"/>
+              <path d="M17 4h.01"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif text-2xl font-bold tracking-tight text-cocoa-900 block leading-none">Piyu's Cakes</span>
+            <span class="text-[11px] uppercase tracking-widest text-gold-600 font-semibold">Talegaon Dabhade</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-cocoa-800">
+          <a href="#menu" class="hover:text-blush-500 transition">Signature Menu</a>
+          <a href="#customizer" class="hover:text-blush-500 transition">Custom Cake Builder</a>
+          <a href="#story" class="hover:text-blush-500 transition">Why Piyu's</a>
+          <a href="#reviews" class="hover:text-blush-500 transition">Reviews (4.7★)</a>
+          <a href="#visit" class="hover:text-blush-500 transition">Visit & Hours</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2.5">
+          <a href="https://wa.me/919096992155?text=Hi%20Priyanka!%20I'd%20like%20to%20inquire%20about%20ordering%20a%20cake%20from%20Piyu's%20Cakes." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-full shadow-sm transition active:scale-95">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <span class="hidden sm:inline">WhatsApp Order</span>
+            <span class="sm:hidden">Order</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-cream-200 text-cocoa-900 hover:bg-cream-300 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Nav -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-cream-200 space-y-2">
+        <a href="#menu" class="block px-3 py-2 rounded-xl text-cocoa-800 font-medium hover:bg-cream-200">Signature Menu</a>
+        <a href="#customizer" class="block px-3 py-2 rounded-xl text-cocoa-800 font-medium hover:bg-cream-200">Custom Cake Builder</a>
+        <a href="#story" class="block px-3 py-2 rounded-xl text-cocoa-800 font-medium hover:bg-cream-200">Why Piyu's</a>
+        <a href="#reviews" class="block px-3 py-2 rounded-xl text-cocoa-800 font-medium hover:bg-cream-200">Customer Reviews (4.7★)</a>
+        <a href="#visit" class="block px-3 py-2 rounded-xl text-cocoa-800 font-medium hover:bg-cream-200">Visit & Hours</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-cream-100 via-cream-50 to-cream-100 pt-10 pb-16 lg:pt-16 lg:pb-24">
+    <!-- Decorative Background Pattern -->
+    <div class="absolute inset-0 bakery-pattern opacity-25 pointer-events-none"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-blush-200/40 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-gold-400/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Content Column -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <!-- Trust Badges Row -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-100/90 border border-amber-300/70 text-amber-950 text-xs font-semibold">
+              <span class="text-amber-500 text-sm">★</span> 4.7 Rated in Talegaon (46+ Reviews)
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-semibold">
+              <span class="w-2 h-2 rounded-full bg-emerald-600"></span> 100% Eggless Options Available
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-blush-100 border border-blush-200 text-blush-600 text-xs font-semibold">
+              Custom Flavors & Designs
+            </span>
+          </div>
+
+          <!-- Main Headline -->
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-cocoa-900 leading-[1.15]">
+            Handcrafted Gourmet Cakes Made Fresh for Your <span class="italic text-blush-500">Celebrations</span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="text-base sm:text-lg text-cocoa-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Baked with love in Talegaon Dabhade by <strong class="text-cocoa-900 font-semibold">Priyanka</strong>. From rich Dark Chocolate with Roasted Nuts to fresh Eggless Pineapple and bespoke celebration themes—every cake is tailored to your taste, sweetness, and style.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-cocoa-900 hover:bg-cocoa-800 text-cream-50 font-semibold px-7 py-4 rounded-2xl shadow-soft transition transform hover:-translate-y-0.5">
+              <span>Explore Signature Cakes</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+            <a href="#customizer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-blush-500 hover:bg-blush-600 text-white font-semibold px-7 py-4 rounded-2xl shadow-warm transition transform hover:-translate-y-0.5">
+              <span>Customize Your Cake</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
+            </a>
+          </div>
+
+          <!-- Quick Highlights -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-cream-300/80 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-cocoa-900">Freshly Baked</p>
+              <p class="text-xs text-cocoa-700">Made strictly to order</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-cocoa-900">Custom Taste</p>
+              <p class="text-xs text-cocoa-700">Ingredients your way</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-cocoa-900">Fair Pricing</p>
+              <p class="text-xs text-cocoa-700">Gourmet quality, honest value</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Column (Rich Custom SVG Artisanal Cake Illustration) -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md">
+            <!-- Decorative Card Frame -->
+            <div class="relative bg-gradient-to-br from-cream-50 via-blush-100/60 to-cream-200 rounded-[2.5rem] p-6 sm:p-8 border border-cream-300 shadow-soft animate-float">
+              <!-- Top Ribbon Tag -->
+              <div class="absolute -top-3.5 right-6 bg-gold-500 text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-md">
+                Signature Creation
+              </div>
+
+              <!-- Custom Artisanal Tiered Cake SVG Artwork -->
+              <svg viewBox="0 0 400 360" class="w-full h-auto drop-shadow-md" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="standGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#D4A359"/>
+                    <stop offset="50%" stop-color="#F2D194"/>
+                    <stop offset="100%" stop-color="#B8863B"/>
+                  </linearGradient>
+                  <linearGradient id="bottomTier" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#5C3A2E"/>
+                    <stop offset="100%" stop-color="#3B2118"/>
+                  </linearGradient>
+                  <linearGradient id="topTier" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#FFF8F0"/>
+                    <stop offset="100%" stop-color="#F3DFC8"/>
+                  </linearGradient>
+                  <linearGradient id="ganacheDrip" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#2E1A12"/>
+                    <stop offset="100%" stop-color="#4A2B1D"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- Soft Background Halo -->
+                <circle cx="200" cy="180" r="145" fill="#FCECEB" opacity="0.75"/>
+                <circle cx="200" cy="180" r="120" fill="#FFFDF9" opacity="0.9"/>
+
+                <!-- Cake Stand -->
+                <path d="M165 295 L235 295 L220 322 L255 332 L145 332 L180 322 Z" fill="url(#standGrad)"/>
+                <ellipse cx="200" cy="295" rx="135" ry="14" fill="url(#standGrad)"/>
+                <ellipse cx="200" cy="292" rx="130" ry="10" fill="#FFFDF9" opacity="0.4"/>
+
+                <!-- Bottom Tier (Dark Chocolate & Roasted Nuts) -->
+                <rect x="95" y="205" width="210" height="85" rx="16" fill="url(#bottomTier)"/>
+                <!-- Gold Ribbon Trim -->
+                <rect x="95" y="274" width="210" height="8" rx="3" fill="#D4A359"/>
+                <!-- Roasted Almonds & Hazelnut Accents on Bottom Tier -->
+                <ellipse cx="122" cy="252" rx="7" ry="4" transform="rotate(-25 122 252)" fill="#D9A066"/>
+                <ellipse cx="155" cy="260" rx="8" ry="4.5" transform="rotate(15 155 260)" fill="#C68B53"/>
+                <ellipse cx="195" cy="255" rx="7" ry="4" transform="rotate(-10 195 255)" fill="#E2B07E"/>
+                <ellipse cx="238" cy="262" rx="8" ry="4.5" transform="rotate(20 238 262)" fill="#C68B53"/>
+                <ellipse cx="275" cy="250" rx="7" ry="4" transform="rotate(-20 275 250)" fill="#D9A066"/>
+
+                <!-- Top Tier (Vanilla Bean & Blush Cream) -->
+                <rect x="130" y="130" width="140" height="78" rx="14" fill="url(#topTier)" stroke="#EAD5BE" stroke-width="1.5"/>
+
+                <!-- Chocolate Ganache Drip on Top Tier -->
+                <path d="M130 142 Q130 130 144 130 L256 130 Q270 130 270 142 L270 156 C265 168 258 168 255 154 C250 144 244 148 242 166 C240 180 231 180 229 162 C226 146 218 148 215 160 C212 172 204 172 201 156 C197 142 189 145 186 168 C184 182 175 182 173 162 C170 146 162 146 158 158 C154 168 147 166 144 152 C140 142 134 148 130 155 Z" fill="url(#ganacheDrip)"/>
+
+                <!-- Whipped Cream Swirls & Berries/Roses on Top -->
+                <circle cx="155" cy="124" r="11" fill="#F6D3D0"/>
+                <circle cx="155" cy="124" r="6" fill="#D97B76"/>
+                <circle cx="200" cy="120" r="14" fill="#FCECEB"/>
+                <circle cx="200" cy="120" r="8" fill="#C45D58"/>
+                <circle cx="245" cy="124" r="11" fill="#F6D3D0"/>
+                <circle cx="245" cy="124" r="6" fill="#D97B76"/>
+
+                <!-- Gold Leaf & Mint Garnish -->
+                <path d="M182 114 Q170 98 188 102 Q194 108 182 114 Z" fill="#6B9E78"/>
+                <path d="M218 114 Q230 98 212 102 Q206 108 218 114 Z" fill="#6B9E78"/>
+                <polygon points="200,82 203,91 212,91 205,96 207,105 200,100 193,105 195,96 188,91 197,91" fill="#D4A359"/>
+
+                <!-- Sparkles -->
+                <circle cx="85" cy="140" r="3" fill="#D4A359"/>
+                <circle cx="315" cy="155" r="3.5" fill="#D97B76"/>
+                <circle cx="95" cy="215" r="2.5" fill="#C45D58"/>
+                <circle cx="310" cy="225" r="3" fill="#D4A359"/>
+              </svg>
+
+              <!-- Floating Bottom Mini Badge -->
+              <div class="mt-2 bg-cream-50/95 backdrop-blur rounded-2xl p-3.5 border border-cream-300 flex items-center justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-blush-500">Customer Bestseller</p>
+                  <p class="font-serif font-bold text-cocoa-900 text-sm sm:text-base">Dark Chocolate & Roasted Nuts</p>
+                </div>
+                <button onclick="selectCakeForBuilder('Dark Chocolate with Roasted Nuts', '1 kg', '100% Eggless')" class="shrink-0 bg-cocoa-900 hover:bg-blush-500 text-white text-xs font-semibold px-3.5 py-2 rounded-xl transition">
+                  Order This
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE MENU & FILTERABLE SHOWCASE -->
+  <section id="menu" class="py-16 lg:py-24 bg-cream-50 border-t border-cream-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-blush-500">Freshly Baked To Order</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900 mt-2">Our Signature Gourmet Menu</h2>
+        <p class="text-cocoa-700 mt-3 text-sm sm:text-base">
+          Crafted using premium couverture chocolate, fresh seasonal fruits, and crunchy roasted nuts. Available in <strong class="text-cocoa-900">100% Eggless</strong> or Regular options.
+        </p>
+      </div>
+
+      <!-- Interactive Category Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12" role="tablist" aria-label="Cake Categories">
+        <button onclick="filterMenu('all')" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition bg-cocoa-900 text-cream-50 shadow-sm">
+          All Creations
+        </button>
+        <button onclick="filterMenu('chocolate')" data-filter="chocolate" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition bg-cream-200 text-cocoa-800 hover:bg-cream-300">
+          Chocolate & Nuts
+        </button>
+        <button onclick="filterMenu('fruity')" data-filter="fruity" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition bg-cream-200 text-cocoa-800 hover:bg-cream-300">
+          Fruity & Fresh
+        </button>
+        <button onclick="filterMenu('custom')" data-filter="custom" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition bg-cream-200 text-cocoa-800 hover:bg-cream-300">
+          Custom & Fusion
+        </button>
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Populated dynamically via JS for clean interactivity -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE CUSTOM CAKE BUILDER & INQUIRY FORM -->
+  <section id="customizer" class="py-16 lg:py-24 bg-gradient-to-b from-cream-100 to-cream-200/70 border-t border-cream-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Tailored To Your Celebration</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900 mt-2">Custom Cake Builder & Order Inquiry</h2>
+        <p class="text-cocoa-700 mt-3 text-sm sm:text-base">
+          Choose your favorite flavor, weight, dietary preference, and custom message. Send your order inquiry directly to Priyanka on WhatsApp in one tap.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left Form Column -->
+        <div class="lg:col-span-7 bg-cream-50 rounded-3xl p-6 sm:p-8 border border-cream-300 shadow-soft">
+          <form id="cake-order-form" class="space-y-6">
+            
+            <!-- Flavor & Weight Row -->
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="flavor-select" class="block text-sm font-semibold text-cocoa-900 mb-2">1. Select Cake Flavor *</label>
+                <select id="flavor-select" required class="w-full rounded-xl border border-cream-300 bg-cream-100/70 px-4 py-3 text-sm text-cocoa-900 font-medium focus:outline-none focus:ring-2 focus:ring-blush-400">
+                  <option value="Dark Chocolate with Roasted Nuts">Dark Chocolate with Roasted Nuts (Signature)</option>
+                  <option value="White Chocolate & Roasted Almond Delight">White Chocolate & Roasted Almond Delight</option>
+                  <option value="Eggless Fresh Pineapple Cream Cake">Eggless Fresh Pineapple Cream Cake</option>
+                  <option value="Belgian Truffle & Ferrero Crunch">Belgian Truffle & Ferrero Crunch</option>
+                  <option value="Rasmalai & Fusion Indian Mithai Cake">Rasmalai & Fusion Indian Mithai Cake</option>
+                  <option value="Custom Theme / Bespoke Flavor">Custom Theme / Bespoke Flavor</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-cocoa-900 mb-2">2. Select Weight *</label>
+                <div class="grid grid-cols-4 gap-2" id="weight-selector">
+                  <button type="button" data-weight="0.5 kg" class="weight-btn py-2.5 px-2 rounded-xl border border-cream-300 bg-cream-100 text-xs sm:text-sm font-semibold text-cocoa-800 hover:border-blush-400 transition">0.5 kg</button>
+                  <button type="button" data-weight="1 kg" class="weight-btn active py-2.5 px-2 rounded-xl border-2 border-blush-500 bg-blush-100 text-xs sm:text-sm font-bold text-blush-600 transition">1 kg</button>
+                  <button type="button" data-weight="1.5 kg" class="weight-btn py-2.5 px-2 rounded-xl border border-cream-300 bg-cream-100 text-xs sm:text-sm font-semibold text-cocoa-800 hover:border-blush-400 transition">1.5 kg</button>
+                  <button type="button" data-weight="2 kg+" class="weight-btn py-2.5 px-2 rounded-xl border border-cream-300 bg-cream-100 text-xs sm:text-sm font-semibold text-cocoa-800 hover:border-blush-400 transition">2 kg+</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dietary Preference & Fulfillment Type -->
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-semibold text-cocoa-900 mb-2">3. Dietary Preference *</label>
+                <div class="grid grid-cols-2 gap-2.5" id="diet-selector">
+                  <button type="button" data-diet="100% Eggless" class="diet-btn active py-2.5 px-3 rounded-xl border-2 border-emerald-600 bg-emerald-50 text-xs sm:text-sm font-bold text-emerald-900 flex items-center justify-center gap-1.5 transition">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span> 100% Eggless
+                  </button>
+                  <button type="button" data-diet="Regular (With Egg)" class="diet-btn py-2.5 px-3 rounded-xl border border-cream-300 bg-cream-100 text-xs sm:text-sm font-semibold text-cocoa-800 hover:border-cocoa-700 transition">
+                    Regular
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-cocoa-900 mb-2">4. Order Option *</label>
+                <div class="grid grid-cols-2 gap-2.5" id="service-selector">
+                  <button type="button" data-service="In-Store Pickup / Takeout" class="service-btn active py-2.5 px-3 rounded-xl border-2 border-cocoa-800 bg-cream-200 text-xs sm:text-sm font-bold text-cocoa-900 transition">
+                    Store Pickup
+                  </button>
+                  <button type="button" data-service="Local Delivery (Talegaon)" class="service-btn py-2.5 px-3 rounded-xl border border-cream-300 bg-cream-100 text-xs sm:text-sm font-semibold text-cocoa-800 hover:border-cocoa-700 transition">
+                    Local Delivery
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Occasion & Custom Cake Message -->
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="occasion-input" class="block text-sm font-semibold text-cocoa-900 mb-2">5. Occasion / Theme Notes</label>
+                <input type="text" id="occasion-input" placeholder="e.g., Birthday, Anniversary, Less Sweet..." class="w-full rounded-xl border border-cream-300 bg-cream-100/70 px-4 py-3 text-sm text-cocoa-900 placeholder:text-cocoa-700/50 focus:outline-none focus:ring-2 focus:ring-blush-400" />
+              </div>
+
+              <div>
+                <label for="message-input" class="block text-sm font-semibold text-cocoa-900 mb-2">6. Message on Cake</label>
+                <input type="text" id="message-input" placeholder="e.g., Happy Birthday Aarav!" class="w-full rounded-xl border border-cream-300 bg-cream-100/70 px-4 py-3 text-sm text-cocoa-900 placeholder:text-cocoa-700/50 focus:outline-none focus:ring-2 focus:ring-blush-400" />
+              </div>
+            </div>
+
+            <!-- Date & Time -->
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="date-input" class="block text-sm font-semibold text-cocoa-900 mb-2">7. Celebration Date *</label>
+                <input type="date" id="date-input" required class="w-full rounded-xl border border-cream-300 bg-cream-100/70 px-4 py-3 text-sm text-cocoa-900 focus:outline-none focus:ring-2 focus:ring-blush-400" />
+              </div>
+
+              <div>
+                <label for="time-input" class="block text-sm font-semibold text-cocoa-900 mb-2">8. Preferred Time (8 AM – 10 PM)</label>
+                <input type="time" id="time-input" value="18:00" class="w-full rounded-xl border border-cream-300 bg-cream-100/70 px-4 py-3 text-sm text-cocoa-900 focus:outline-none focus:ring-2 focus:ring-blush-400" />
+              </div>
+            </div>
+
+            <!-- Customer Details -->
+            <div class="grid sm:grid-cols-2 gap-5 pt-2 border-t border-cream-200">
+              <div>
+                <label for="customer-name" class="block text-sm font-semibold text-cocoa-900 mb-2">Your Name *</label>
+                <input type="text" id="customer-name" required placeholder="Enter your full name" class="w-full rounded-xl border border-cream-300 bg-cream-100/70 px-4 py-3 text-sm text-cocoa-900 placeholder:text-cocoa-700/50 focus:outline-none focus:ring-2 focus:ring-blush-400" />
+              </div>
+
+              <div>
+                <label for="customer-phone" class="block text-sm font-semibold text-cocoa-900 mb-2">Phone / WhatsApp Number *</label>
+                <input type="tel" id="customer-phone" required placeholder="e.g., 98220 XXXXX" class="w-full rounded-xl border border-cream-300 bg-cream-100/70 px-4 py-3 text-sm text-cocoa-900 placeholder:text-cocoa-700/50 focus:outline-none focus:ring-2 focus:ring-blush-400" />
+              </div>
+            </div>
+
+            <!-- Submit Buttons -->
+            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+              <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 px-6 rounded-2xl shadow-warm transition transform active:scale-98">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                <span>Send Order Inquiry via WhatsApp</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Live Order Preview Summary Card -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="bg-cocoa-900 text-cream-50 rounded-3xl p-6 sm:p-8 shadow-soft border border-cocoa-700 relative overflow-hidden">
+            <div class="absolute -right-12 -top-12 w-40 h-40 rounded-full bg-blush-500/20 blur-2xl pointer-events-none"></div>
+            
+            <div class="flex items-center justify-between border-b border-cocoa-700 pb-4 mb-5">
+              <div>
+                <span class="text-xs uppercase tracking-widest text-gold-400 font-semibold">Live Summary</span>
+                <h3 class="font-serif text-2xl font-bold mt-0.5">Your Custom Cake</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-cocoa-800 border border-cocoa-700 text-xs text-cream-200 font-medium">
+                Fresh Bake
+              </span>
+            </div>
+
+            <dl class="space-y-3.5 text-sm">
+              <div class="flex justify-between gap-4">
+                <dt class="text-cream-300">Flavor:</dt>
+                <dd id="summary-flavor" class="font-semibold text-right text-cream-50">Dark Chocolate with Roasted Nuts</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-cream-300">Weight:</dt>
+                <dd id="summary-weight" class="font-semibold text-gold-400">1 kg</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-cream-300">Dietary:</dt>
+                <dd id="summary-diet" class="font-semibold text-emerald-400">100% Eggless</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-cream-300">Service:</dt>
+                <dd id="summary-service" class="font-semibold text-cream-50">In-Store Pickup / Takeout</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-cream-300">Occasion:</dt>
+                <dd id="summary-occasion" class="font-medium text-right text-cream-200 italic">Not specified</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-cream-300">Cake Message:</dt>
+                <dd id="summary-message" class="font-medium text-right text-blush-200 italic">"None"</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-cream-300">Date & Time:</dt>
+                <dd id="summary-datetime" class="font-semibold text-right text-cream-50">Select date</dd>
+              </div>
+            </dl>
+
+            <div class="mt-6 pt-5 border-t border-cocoa-700 space-y-3">
+              <div class="bg-cocoa-800/90 rounded-2xl p-4 text-xs text-cream-200 leading-relaxed">
+                <p class="font-semibold text-gold-400 mb-1">How Ordering Works:</p>
+                Priyanka reviews every custom cake inquiry personally to confirm exact design details, ingredient customizations, and final quote via WhatsApp or call.
+              </div>
+              <div class="flex items-center justify-between text-xs text-cream-300 pt-1">
+                <span>Accepted Payments:</span>
+                <span class="font-semibold text-cream-50">Google Pay (UPI) & Cash</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PIYU'S CAKES (ARTISANAL DIFFERENCE) -->
+  <section id="story" class="py-16 lg:py-24 bg-cream-50 border-t border-cream-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        
+        <div class="lg:col-span-5">
+          <div class="bg-gradient-to-br from-blush-100 to-cream-200 rounded-3xl p-8 border border-cream-300 relative">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-white text-blush-600 text-xs font-bold uppercase tracking-wider mb-4 shadow-xs">
+              About The Baker
+            </span>
+            <h3 class="font-serif text-3xl font-bold text-cocoa-900 leading-snug">
+              Homemade Warmth Meets Gourmet Craftsmanship
+            </h3>
+            <p class="text-cocoa-700 mt-4 text-sm sm:text-base leading-relaxed">
+              Unlike mass-produced commercial bakery chains, every cake at <strong class="text-cocoa-900">Piyu's Cakes</strong> is baked fresh in small batches in Talegaon Dabhade. Priyanka works directly with you to customize sweetness levels, nut toppings, fillings, and aesthetic themes—ensuring your celebration centerpiece tastes even better than it looks.
+            </p>
+            <div class="mt-6 flex items-center gap-3 pt-4 border-t border-cream-300">
+              <div class="w-12 h-12 rounded-full bg-cocoa-900 text-gold-400 font-serif font-bold text-xl flex items-center justify-center">
+                P
+              </div>
+              <div>
+                <p class="font-bold text-cocoa-900 text-sm">Priyanka</p>
+                <p class="text-xs text-cocoa-700">Founder & Head Cake Artist, Piyu's Cakes</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
+          <!-- Feature 1 -->
+          <div class="bg-cream-100/70 p-6 rounded-3xl border border-cream-300/80">
+            <div class="w-11 h-11 rounded-2xl bg-blush-100 text-blush-600 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+            </div>
+            <h4 class="font-serif text-xl font-bold text-cocoa-900">100% Ingredient Customization</h4>
+            <p class="text-sm text-cocoa-700 mt-2 leading-relaxed">
+              Want extra roasted almonds, dark chocolate ganache, or lighter cream? Every recipe is adjusted to your family's preferences.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="bg-cream-100/70 p-6 rounded-3xl border border-cream-300/80">
+            <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h4 class="font-serif text-xl font-bold text-cocoa-900">Pure Eggless Kitchen Options</h4>
+            <p class="text-sm text-cocoa-700 mt-2 leading-relaxed">
+              Soft, moist, and rich 100% eggless sponges baked with care—loved by vegetarians and cake connoisseurs alike.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="bg-cream-100/70 p-6 rounded-3xl border border-cream-300/80">
+            <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h4 class="font-serif text-xl font-bold text-cocoa-900">Reasonable & Honest Pricing</h4>
+            <p class="text-sm text-cocoa-700 mt-2 leading-relaxed">
+              Premium gourmet ingredients and intricate hand-piped designs without inflated commercial showroom markups.
+            </p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="bg-cream-100/70 p-6 rounded-3xl border border-cream-300/80">
+            <div class="w-11 h-11 rounded-2xl bg-cocoa-200/60 text-cocoa-900 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            </div>
+            <h4 class="font-serif text-xl font-bold text-cocoa-900">Aesthetic Custom Designs</h4>
+            <p class="text-sm text-cocoa-700 mt-2 leading-relaxed">
+              From minimalist floral elegance to fun kids' birthday themes, every cake is crafted to shine in your celebration photos.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER LOVE / TESTIMONIALS SECTION -->
+  <section id="reviews" class="py-16 lg:py-24 bg-cream-100 border-t border-cream-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-blush-500">Customer Love in Talegaon</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900 mt-2">What Our Happy Customers Say</h2>
+        </div>
+        <div class="inline-flex items-center gap-3 bg-cream-50 px-5 py-3 rounded-2xl border border-cream-300 shadow-xs">
+          <div class="text-amber-500 text-xl tracking-tight">★★★★★</div>
+          <div>
+            <p class="text-sm font-bold text-cocoa-900">4.7 out of 5 Stars</p>
+            <p class="text-xs text-cocoa-700">Based on 46+ verified Google reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <article class="bg-cream-50 rounded-3xl p-7 border border-cream-300 shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-500 text-sm">★★★★★</span>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blush-100 text-blush-600">Dark Chocolate & Nuts</span>
+            </div>
+            <p class="text-cocoa-800 text-sm sm:text-base leading-relaxed italic">
+              "Priyanka makes the most delicious homemade cakes in Talegaon! We ordered the Dark Chocolate with Roasted Nuts and everyone at the party loved how fresh and rich it tasted—way better than any commercial cake shop."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-cream-200 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-blush-200 text-cocoa-900 font-bold text-sm flex items-center justify-center">SM</div>
+            <div>
+              <p class="text-sm font-bold text-cocoa-900">Sneha M.</p>
+              <p class="text-xs text-cocoa-700">Talegaon Dabhade • Local Guide</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="bg-cream-50 rounded-3xl p-7 border border-cream-300 shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-500 text-sm">★★★★★</span>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800">100% Eggless</span>
+            </div>
+            <p class="text-cocoa-800 text-sm sm:text-base leading-relaxed italic">
+              "Ordered a 1kg Eggless Fresh Pineapple cake for my parents' anniversary. Priyanka willingly customized the sweetness and cream just as we requested, and the pricing was super reasonable!"
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-cream-200 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-gold-400/30 text-cocoa-900 font-bold text-sm flex items-center justify-center">RK</div>
+            <div>
+              <p class="text-sm font-bold text-cocoa-900">Rohan Kulkarni</p>
+              <p class="text-xs text-cocoa-700">Talegaon Dabhade • Verified Customer</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="bg-cream-50 rounded-3xl p-7 border border-cream-300 shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-500 text-sm">★★★★★</span>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-100 text-amber-900">Custom Theme Cake</span>
+            </div>
+            <p class="text-cocoa-800 text-sm sm:text-base leading-relaxed italic">
+              "The aesthetic presentation of our custom birthday cake was stunning! White chocolate with roasted almonds was a huge hit. Soft sponge, fresh ingredients, and timely pickup right near Chakan Road."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-cream-200 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-cocoa-200 text-cocoa-900 font-bold text-sm flex items-center justify-center">AP</div>
+            <div>
+              <p class="text-sm font-bold text-cocoa-900">Anjali Patil</p>
+              <p class="text-xs text-cocoa-700">Pune • Verified Customer</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VISIT & CONTACT SECTION -->
+  <section id="visit" class="py-16 lg:py-24 bg-cream-50 border-t border-cream-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-cream-100 rounded-[2.5rem] border border-cream-300 p-6 sm:p-10 lg:p-12 shadow-soft">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          
+          <!-- Left Store Details -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-blush-500">Visit Our Bakery</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa-900 mt-1">Find Piyu's Cakes in Talegaon Dabhade</h2>
+            </div>
+
+            <!-- Address Block -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-2xl bg-blush-100 text-blush-600 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-bold text-cocoa-900 text-base">Bakery Address</h3>
+                <p class="text-cocoa-700 text-sm sm:text-base mt-1 leading-relaxed">
+                  Plot no-58B, Vidya Vihar Colony, Chakan Road,<br />
+                  Near Balaji Marbal, Talegaon Dabhade,<br />
+                  Pune, Maharashtra 410507
+                </p>
+                <a href="https://maps.app.goo.gl/b5q7QzV2iCAazGA58" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blush-600 hover:text-blush-500 mt-2">
+                  <span>Open in Google Maps</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Hours & Contact Row -->
+            <div class="grid sm:grid-cols-2 gap-6 pt-2">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-cocoa-900 text-sm">Opening Hours</h4>
+                  <p class="text-sm text-cocoa-700 mt-0.5">Monday – Sunday</p>
+                  <p class="text-sm font-semibold text-cocoa-900">8:00 AM – 10:00 PM</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-cocoa-900 text-sm">Phone & WhatsApp</h4>
+                  <p class="text-sm font-semibold text-cocoa-900 mt-0.5">+91 90969 92155</p>
+                  <p class="text-xs text-cocoa-700">090969 92155</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Service, Payment & Parking Badges -->
+            <div class="pt-4 border-t border-cream-300 space-y-3">
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-xl bg-cream-50 border border-cream-300 text-xs font-semibold text-cocoa-800">✓ Custom Orders</span>
+                <span class="px-3 py-1.5 rounded-xl bg-cream-50 border border-cream-300 text-xs font-semibold text-cocoa-800">✓ In-Store Pickup</span>
+                <span class="px-3 py-1.5 rounded-xl bg-cream-50 border border-cream-300 text-xs font-semibold text-cocoa-800">✓ Takeout</span>
+                <span class="px-3 py-1.5 rounded-xl bg-cream-50 border border-cream-300 text-xs font-semibold text-cocoa-800">✓ Local Delivery</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-xl bg-blue-50 border border-blue-200 text-xs font-semibold text-blue-900">Google Pay (UPI) Accepted</span>
+                <span class="px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-900">Cash Accepted</span>
+                <span class="px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900">Free Street Parking Available</span>
+              </div>
+            </div>
+
+            <!-- Quick Call / WhatsApp Buttons -->
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <a href="tel:+919096992155" class="inline-flex items-center justify-center gap-2 bg-cocoa-900 hover:bg-cocoa-800 text-cream-50 font-semibold px-6 py-3.5 rounded-2xl transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>Call +91 90969 92155</span>
+              </a>
+              <a href="https://wa.me/919096992155?text=Hello%20Piyu's%20Cakes!%20I%20found%20you%20online%20and%20would%20like%20to%20place%20a%20cake%20order." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3.5 rounded-2xl transition">
+                <span>Chat on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Styled Location Map Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-cream-50 rounded-3xl p-6 border border-cream-300 shadow-sm">
+              <!-- Custom Stylized Neighborhood Map Illustration -->
+              <div class="relative rounded-2xl overflow-hidden bg-gradient-to-br from-cream-200 via-cream-100 to-blush-100 border border-cream-300 p-6">
+                <svg viewBox="0 0 360 260" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Stylized Roads -->
+                  <path d="M0 190 Q180 175 360 195" stroke="#FFFDF9" stroke-width="18" fill="none"/>
+                  <path d="M0 190 Q180 175 360 195" stroke="#E5D3BE" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+                  <path d="M180 0 L180 260" stroke="#FFFDF9" stroke-width="14" fill="none"/>
+                  
+                  <!-- Road Labels -->
+                  <text x="24" y="185" fill="#5C3A2E" font-size="10" font-weight="700" font-family="sans-serif">CHAKAN ROAD</text>
+                  <text x="188" y="45" fill="#5C3A2E" font-size="9" font-weight="600" font-family="sans-serif">VIDYA VIHAR COLONY</text>
+
+                  <!-- Landmark: Balaji Marbal -->
+                  <rect x="65" y="125" width="76" height="34" rx="8" fill="#EFE0CE" stroke="#D4A359" stroke-width="1"/>
+                  <text x="103" y="145" text-anchor="middle" fill="#432818" font-size="9" font-weight="600" font-family="sans-serif">Near Balaji Marbal</text>
+
+                  <!-- Piyu's Cakes Pin -->
+                  <circle cx="225" cy="128" r="34" fill="#C45D58" opacity="0.16"/>
+                  <path d="M225 78 C206 78 192 92 192 110 C192 132 225 162 225 162 C225 162 258 132 258 110 C258 92 244 78 225 78 Z" fill="#C45D58"/>
+                  <circle cx="225" cy="109" r="12" fill="#FFFDF9"/>
+                  <circle cx="225" cy="109" r="5" fill="#2E1A12"/>
+
+                  <!-- Pin Label Pill -->
+                  <rect x="165" y="42" width="120" height="28" rx="14" fill="#2E1A12"/>
+                  <text x="225" y="60" text-anchor="middle" fill="#FFFDF9" font-size="11" font-weight="700" font-family="serif">Piyu's Cakes ★ 4.7</text>
+                </svg>
+
+                <div class="mt-4 flex items-center justify-between gap-2 bg-white/90 backdrop-blur rounded-xl p-3 border border-cream-300">
+                  <div>
+                    <p class="text-xs font-bold text-cocoa-900">Plot no-58B, Vidya Vihar Colony</p>
+                    <p class="text-[11px] text-cocoa-700">Talegaon Dabhade, Pune 410507</p>
+                  </div>
+                  <a href="https://www.google.com/maps/place/Piyu's+Cakes/@18.7354962,73.6906587,18z" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-blush-500 hover:bg-blush-600 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition">
+                    Directions
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-cocoa-900 text-cream-200 py-12 border-t border-cocoa-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-cocoa-800">
+        <div class="text-center md:text-left">
+          <span class="font-serif text-2xl font-bold text-cream-50">Piyu's Cakes</span>
+          <p class="text-sm text-cream-300 mt-1">Freshly baked, handcrafted gourmet & customized cakes in Talegaon Dabhade.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-6 text-sm">
+          <a href="#menu" class="hover:text-gold-400 transition">Menu</a>
+          <a href="#customizer" class="hover:text-gold-400 transition">Custom Orders</a>
+          <a href="#reviews" class="hover:text-gold-400 transition">Reviews</a>
+          <a href="#visit" class="hover:text-gold-400 transition">Contact</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-cream-300/80 gap-2">
+        <p>© 2026 Piyu's Cakes (Priyanka). All rights reserved.</p>
+        <p>Plot no-58B Vidya Vihar Colony, Chakan Road, Talegaon Dabhade, Pune 410507</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ORDER CONFIRMATION MODAL -->
+  <div id="confirmation-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-cocoa-900/60 backdrop-blur-xs p-4">
+    <div class="bg-cream-50 rounded-3xl max-w-md w-full p-6 sm:p-8 border border-cream-300 shadow-2xl transform transition-all">
+      <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-4">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <h3 class="font-serif text-2xl font-bold text-center text-cocoa-900">Order Inquiry Ready!</h3>
+      <p class="text-sm text-cocoa-700 text-center mt-2 leading-relaxed">
+        Your custom cake details have been formatted for WhatsApp. If WhatsApp didn't open automatically, use the button below or copy your order summary.
+      </p>
+
+      <div id="modal-order-preview" class="mt-4 bg-cream-100 rounded-2xl p-4 border border-cream-300 text-xs text-cocoa-800 whitespace-pre-line font-mono max-h-44 overflow-y-auto"></div>
+
+      <div class="mt-6 flex flex-col gap-2.5">
+        <a id="modal-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-5 rounded-xl transition">
+          <span>Open WhatsApp Chat (+91 90969 92155)</span>
+        </a>
+        <button type="button" onclick="copyOrderSummary()" id="copy-btn" class="w-full py-3 px-4 rounded-xl bg-cream-200 hover:bg-cream-300 text-cocoa-900 text-sm font-semibold transition">
+          Copy Order Details
+        </button>
+        <button type="button" onclick="closeModal()" class="w-full py-2.5 text-xs font-semibold text-cocoa-700 hover:text-cocoa-900">
+          Close Window
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE JAVASCRIPT -->
+  <script>
+    // Signature Cakes Catalog Data
+    const cakesData = [
+      {
+        id: 1,
+        name: "Dark Chocolate with Roasted Nuts",
+        category: "chocolate",
+        badge: "Bestseller • Eggless Available",
+        weights: ["500g", "1 kg", "1.5 kg+"],
+        notes: "Rich dark couverture chocolate ganache layered between moist cocoa sponge, generously studded with crunchy roasted almonds and hazelnuts.",
+        accentFrom: "#3B2118",
+        accentTo: "#6E4332",
+        iconType: "chocolate"
+      },
+      {
+        id: 2,
+        name: "Eggless Fresh Pineapple Cream Cake",
+        category: "fruity",
+        badge: "100% Eggless • Customer Favorite",
+        weights: ["500g", "1 kg", "1.5 kg+"],
+        notes: "Light, cloud-soft vanilla sponge soaked in house-made pineapple compote, layered with whipped dairy cream and juicy pineapple chunks.",
+        accentFrom: "#EAB308",
+        accentTo: "#FEF08A",
+        iconType: "pineapple"
+      },
+      {
+        id: 3,
+        name: "White Chocolate & Roasted Almond Delight",
+        category: "chocolate",
+        badge: "Gourmet Signature",
+        weights: ["500g", "1 kg", "1.5 kg+"],
+        notes: "Silky Belgian white chocolate truffle cream paired with caramelized roasted almond slivers and delicate white chocolate curls.",
+        accentFrom: "#D4A359",
+        accentTo: "#F7EDE2",
+        iconType: "whitechoc"
+      },
+      {
+        id: 4,
+        name: "Belgian Truffle & Ferrero Crunch",
+        category: "chocolate",
+        badge: "Rich Indulgence",
+        weights: ["500g", "1 kg", "2 kg+"],
+        notes: "Decadent 55% Belgian dark chocolate ganache with crispy wafer hazelnut praline crunch and Ferrero Rocher crown.",
+        accentFrom: "#2E1A12",
+        accentTo: "#8C583A",
+        iconType: "truffle"
+      },
+      {
+        id: 5,
+        name: "Rasmalai & Fusion Indian Mithai Cake",
+        category: "custom",
+        badge: "Festive Favorite • 100% Eggless",
+        weights: ["500g", "1 kg", "1.5 kg+"],
+        notes: "Cardamom-saffron infused sponge soaked in chilled kesar rasmalai milk, topped with soft rasmalai pieces, pistachios, and dried rose petals.",
+        accentFrom: "#D97706",
+        accentTo: "#FDE68A",
+        iconType: "rasmalai"
+      },
+      {
+        id: 6,
+        name: "Custom Theme & Celebration Cakes",
+        category: "custom",
+        badge: "Birthdays • Weddings • Anniversaries",
+        weights: ["1 kg", "1.5 kg", "2 kg+"],
+        notes: "Bespoke tiered or single-tier designs tailored to your theme, colors, and favorite flavor—crafted fresh by Priyanka for memorable milestones.",
+        accentFrom: "#C45D58",
+        accentTo: "#F6D3D0",
+        iconType: "celebration"
+      }
+    ];
+
+    // Helper to render custom artisanal SVG graphics for each cake card
+    function getCakeCardSVG(cake) {
+      return `
+        <svg viewBox="0 0 320 170" class="w-full h-44 object-cover" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="grad-${cake.id}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${cake.accentFrom}" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="${cake.accentTo}" stop-opacity="0.55"/>
+            </linearGradient>
+          </defs>
+          <rect width="320" height="170" fill="url(#grad-${cake.id})"/>
+          <circle cx="160" cy="88" r="58" fill="#FFFDF9" opacity="0.85"/>
+          <!-- Stylized Cake Slice / Whole Cake Graphic -->
+          <ellipse cx="160" cy="126" rx="68" ry="10" fill="#D4A359" opacity="0.7"/>
+          <rect x="108" y="76" width="104" height="48" rx="10" fill="${cake.accentFrom}"/>
+          <path d="M108 86 Q108 76 118 76 L202 76 Q212 76 212 86 L212 94 C206 102 200 100 196 90 C192 82 186 84 182 96 C178 106 170 106 166 92 C162 82 154 84 150 96 C146 106 138 106 134 92 C130 82 122 84 118 94 C114 100 110 96 108 92 Z" fill="#FFFDF9" opacity="0.9"/>
+          <!-- Garnish Topper -->
+          <circle cx="144" cy="70" r="6" fill="#C45D58"/>
+          <circle cx="160" cy="67" r="7.5" fill="#D4A359"/>
+          <circle cx="176" cy="70" r="6" fill="#C45D58"/>
+          <path d="M158 58 Q152 46 164 49 Q168 54 158 58 Z" fill="#4D7C5B"/>
+        </svg>
+      `;
+    }
+
+    // Render Menu Cards
+    function renderMenu(filter = 'all') {
+      const grid = document.getElementById('menu-grid');
+      const filtered = filter === 'all' ? cakesData : cakesData.filter(c => c.category === filter);
+
+      grid.innerHTML = filtered.map(cake => `
+        <div class="cake-card bg-cream-100/80 rounded-3xl border border-cream-300 overflow-hidden shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="relative">
+              ${getCakeCardSVG(cake)}
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-cream-50/95 backdrop-blur text-cocoa-900 text-[11px] font-bold shadow-xs border border-cream-300">
+                ${cake.badge}
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif text-xl font-bold text-cocoa-900 leading-snug">${cake.name}</h3>
+              <p class="text-sm text-cocoa-700 mt-2.5 leading-relaxed">${cake.notes}</p>
+              
+              <!-- Available Weights -->
+              <div class="mt-4 flex flex-wrap items-center gap-1.5">
+                <span class="text-xs font-semibold text-cocoa-700 mr-1">Weights:</span>
+                ${cake.weights.map(w => `
+                  <span class="px-2.5 py-0.5 rounded-lg bg-cream-200 text-cocoa-900 text-xs font-semibold">${w}</span>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-2">
+            <button onclick="selectCakeForBuilder('${cake.name.replace(/'/g, "\\'")}', '1 kg', '100% Eggless')"
+              class="w-full py-3 px-4 rounded-2xl bg-cocoa-900 hover:bg-blush-500 text-cream-50 text-sm font-semibold transition flex items-center justify-center gap-2">
+              <span>Customize & Order</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Category Tab Filter Handler
+    function filterMenu(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.remove('bg-cream-200', 'text-cocoa-800');
+          btn.classList.add('bg-cocoa-900', 'text-cream-50', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-cocoa-900', 'text-cream-50', 'shadow-sm');
+          btn.classList.add('bg-cream-200', 'text-cocoa-800');
+        }
+      });
+      renderMenu(category);
+    }
+
+    // Order Builder State
+    const orderState = {
+      flavor: "Dark Chocolate with Roasted Nuts",
+      weight: "1 kg",
+      diet: "100% Eggless",
+      service: "In-Store Pickup / Takeout",
+      occasion: "",
+      message: "",
+      date: "",
+      time: "18:00"
+    };
+
+    // Update Live Summary Preview
+    function updateSummary() {
+      document.getElementById('summary-flavor').textContent = orderState.flavor;
+      document.getElementById('summary-weight').textContent = orderState.weight;
+      document.getElementById('summary-diet').textContent = orderState.diet;
+      document.getElementById('summary-service').textContent = orderState.service;
+      document.getElementById('summary-occasion').textContent = orderState.occasion.trim() || "Not specified";
+      document.getElementById('summary-message').textContent = orderState.message.trim() ? `"${orderState.message.trim()}"` : '"None"';
+
+      if (orderState.date) {
+        const formattedDate = new Date(orderState.date + 'T00:00:00').toLocaleDateString('en-IN', {
+          day: 'numeric', month: 'short', year: 'numeric'
+        });
+        document.getElementById('summary-datetime').textContent = `${formattedDate} at ${formatTime12Hour(orderState.time)}`;
+      } else {
+        document.getElementById('summary-datetime').textContent = "Select date";
+      }
+    }
+
+    function formatTime12Hour(timeStr) {
+      if (!timeStr) return "";
+      const [hours, minutes] = timeStr.split(':');
+      const h = parseInt(hours, 10);
+      const ampm = h >= 12 ? 'PM' : 'AM';
+      const h12 = h % 12 || 12;
+      return `${h12}:${minutes} ${ampm}`;
+    }
+
+    // Pre-fill builder from Menu Card click
+    function selectCakeForBuilder(flavorName, weight = '1 kg', diet = '100% Eggless') {
+      const select = document.getElementById('flavor-select');
+      // Match option or set custom
+      let matched = false;
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === flavorName) {
+          select.selectedIndex = i;
+          matched = true;
+          break;
+        }
+      }
+      if (!matched) {
+        select.value = "Custom Theme / Bespoke Flavor";
+      }
+      orderState.flavor = select.value;
+      updateSummary();
+
+      // Smooth scroll to customizer
+      document.getElementById('customizer').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Interactive Pill Selectors Setup
+    function setupPillSelectors() {
+      // Weight buttons
+      document.querySelectorAll('.weight-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.weight-btn').forEach(b => {
+            b.className = 'weight-btn py-2.5 px-2 rounded-xl border border-cream-300 bg-cream-100 text-xs sm:text-sm font-semibold text-cocoa-800 hover:border-blush-400 transition';
+          });
+          btn.className = 'weight-btn active py-2.5 px-2 rounded-xl border-2 border-blush-500 bg-blush-100 text-xs sm:text-sm font-bold text-blush-600 transition';
+          orderState.weight = btn.dataset.weight;
+          updateSummary();
+        });
+      });
+
+      // Diet buttons
+      document.querySelectorAll('.diet-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.diet-btn').forEach(b => {
+            b.className = 'diet-btn py-2.5 px-3 rounded-xl border border-cream-300 bg-cream-100 text-xs sm:text-sm font-semibold text-cocoa-800 hover:border-cocoa-700 transition';
+          });
+          if (btn.dataset.diet.includes('Eggless')) {
+            btn.className = 'diet-btn active py-2.5 px-3 rounded-xl border-2 border-emerald-600 bg-emerald-50 text-xs sm:text-sm font-bold text-emerald-900 flex items-center justify-center gap-1.5 transition';
+          } else {
+            btn.className = 'diet-btn active py-2.5 px-3 rounded-xl border-2 border-cocoa-800 bg-cream-200 text-xs sm:text-sm font-bold text-cocoa-900 transition';
+          }
+          orderState.diet = btn.dataset.diet;
+          updateSummary();
+        });
+      });
+
+      // Service buttons
+      document.querySelectorAll('.service-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.service-btn').forEach(b => {
+            b.className = 'service-btn py-2.5 px-3 rounded-xl border border-cream-300 bg-cream-100 text-xs sm:text-sm font-semibold text-cocoa-800 hover:border-cocoa-700 transition';
+          });
+          btn.className = 'service-btn active py-2.5 px-3 rounded-xl border-2 border-cocoa-800 bg-cream-200 text-xs sm:text-sm font-bold text-cocoa-900 transition';
+          orderState.service = btn.dataset.service;
+          updateSummary();
+        });
+      });
+    }
+
+    // Modal & WhatsApp Submission Handling
+    let lastFormattedMessage = "";
+
+    function closeModal() {
+      const modal = document.getElementById('confirmation-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copyOrderSummary() {
+      const tempTextArea = document.createElement('textarea');
+      tempTextArea.value = lastFormattedMessage;
+      document.body.appendChild(tempTextArea);
+      tempTextArea.select();
+      try {
+        document.execCommand('copy');
+        const copyBtn = document.getElementById('copy-btn');
+        copyBtn.textContent = 'Copied to Clipboard!';
+        setTimeout(() => {
+          copyBtn.textContent = 'Copy Order Details';
+        }, 2500);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(tempTextArea);
+    }
+
+    // Initialize Page
+    document.addEventListener('DOMContentLoaded', () => {
+      renderMenu('all');
+      setupPillSelectors();
+
+      // Set default tomorrow's date for convenience
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const yyyy = tomorrow.getFullYear();
+      const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+      const dd = String(tomorrow.getDate()).padStart(2, '0');
+      const dateInput = document.getElementById('date-input');
+      dateInput.min = `${yyyy}-${mm}-${dd}`;
+      dateInput.value = `${yyyy}-${mm}-${dd}`;
+      orderState.date = dateInput.value;
+      updateSummary();
+
+      // Bind Live Form Inputs
+      document.getElementById('flavor-select').addEventListener('change', (e) => {
+        orderState.flavor = e.target.value;
+        updateSummary();
+      });
+      document.getElementById('occasion-input').addEventListener('input', (e) => {
+        orderState.occasion = e.target.value;
+        updateSummary();
+      });
+      document.getElementById('message-input').addEventListener('input', (e) => {
+        orderState.message = e.target.value;
+        updateSummary();
+      });
+      dateInput.addEventListener('change', (e) => {
+        orderState.date = e.target.value;
+        updateSummary();
+      });
+      document.getElementById('time-input').addEventListener('change', (e) => {
+        orderState.time = e.target.value;
+        updateSummary();
+      });
+
+      // Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      // Form Submission -> WhatsApp + Confirmation Modal
+      document.getElementById('cake-order-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const customerName = document.getElementById('customer-name').value.trim();
+        const customerPhone = document.getElementById('customer-phone').value.trim();
+        const formattedDate = new Date(orderState.date + 'T00:00:00').toLocaleDateString('en-IN', {
+          day: 'numeric', month: 'short', year: 'numeric'
+        });
+
+        lastFormattedMessage = [
+          `Hello Priyanka! I'd like to place a custom cake inquiry at *Piyu's Cakes*:`,
+          ``,
+          `• *Flavor:* ${orderState.flavor}`,
+          `• *Weight:* ${orderState.weight}`,
+          `• *Preference:* ${orderState.diet}`,
+          `• *Option:* ${orderState.service}`,
+          `• *Date & Time:* ${formattedDate} at ${formatTime12Hour(orderState.time)}`,
+          orderState.occasion ? `• *Occasion/Notes:* ${orderState.occasion}` : null,
+          orderState.message ? `• *Message on Cake:* "${orderState.message}"` : null,
+          ``,
+          `*Customer Details:*`,
+          `Name: ${customerName}`,
+          `Phone: ${customerPhone}`
+        ].filter(Boolean).join('\n');
+
+        const whatsappURL = `https://wa.me/919096992155?text=${encodeURIComponent(lastFormattedMessage)}`;
+
+        // Show Confirmation Modal
+        document.getElementById('modal-order-preview').textContent = lastFormattedMessage;
+        document.getElementById('modal-whatsapp-link').href = whatsappURL;
+        const modal = document.getElementById('confirmation-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+
+        // Open WhatsApp in new tab
+        window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+      });
+    });
+  </script>
+</body>
+</html>
